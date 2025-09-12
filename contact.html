@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note Beacon</title>
+    <link rel="stylesheet" href="Contact.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="IMG/logo.png" alt="Note Beacon Logo" class="header-logo">
+        </div>
+        <nav>
+            <h1>Note Beacon</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="notes.html">Notes</a></li>
+                <li><a href="minor.html">Minor Projects</a></li>
+                <li><a href="pre-papers.html">Previous Papers</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="header-container">
+        </div>
+    </header>
+    <main>
+        <h2>Get in Touch</h2>
+        <form action="contact.php" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+        
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+        
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+        
+            <button type="submit">Send</button>
+        </form>        
+        <div class="contact-info">
+            <div>
+                <h3>Join Our Discord</h3>
+                <p>Click to connect with us on Discord</p>
+                <div class="social-links">
+                    <a href="your-discord-link">
+                        <img src="IMG\discord.png" alt="Discord Logo">
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h3>Join Our Telegram</h3>
+                <p>Click to join our Telegram group</p>
+                <div class="social-links">
+                    <a href="your-telegram-link">
+                        <img src="IMG\telegram.png" alt="Telegram Logo">
+                    </a>
+                </div>
+            </div>
+        </div>        
+        <h3>Join Our Community</h3>
+        <p>For quick support and updates, join our Discord and Telegram channels:</p>
+        <p>You can ask for more Notes,previous Exam Paper and other Question</p>
+    </main>
+    <footer>
+        <p>&copy; 2024 Note Beacon. All Rights Reserved.</p>
+    </footer>
+    <script src="contact.js" defer></script>
+</body>
+</html>

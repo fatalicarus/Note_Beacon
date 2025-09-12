@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note Beacon</title>
+    <link rel="stylesheet" href="pre-papers.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="IMG/logo.png" alt="Note Beacon Logo" class="header-logo">
+        </div>
+        <nav>
+            <h1>Note Beacon</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="notes.html">Notes</a></li>
+                <li><a href="minor.html">Minor Projects</a></li>
+                <li><a href="pre-papers.html">Previous Papers</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="header-container">
+        </div>
+    </header>
+    <main>
+        <section id="previous-papers">
+            <h2>Previous Year Exam Papers</h2>
+            <b>
+            <p>Access previous year exam papers for all courses and prepare effectively. Download the papers to understand the exam pattern better.</p>
+            <p>Stay ahead of your exams by practicing previous papers. This resource helps you understand frequently asked questions and improves your exam strategies.</p>
+            <p>For any updates on exam dates or new papers, check the official website or our <a href="contact.html">Contact Us</a> page for assistance.</p>
+            <p>Don’t forget to check out our <a href="notes.html">Notes</a> section for more resources to help you study!</p>
+            </b>
+        </section>
+        
+        
+        <h2>Select Course, Semester, and Subject for Pre-Paper</h2>
+        <form>
+            <label for="course">Course:</label>
+            <select id="course" onchange="updateSubjects()">
+                <option value="">--Select Course--</option>
+                <option value="bca">BCA</option>
+                <option value="btech_cse">BTech (CSE)</option>
+                <option value="btech_ece">BTech (ECE)</option>
+            </select>
+
+            <label for="semester">Semester:</label>
+            <select id="semester" onchange="updateSubjects()">
+                <option value="">--Select Semester--</option>
+                <option value="1">Semester 1</option>
+                <option value="2">Semester 2</option>
+                <option value="3">Semester 3</option>
+                <option value="4">Semester 4</option>
+                <option value="5">Semester 5</option>
+                <option value="6">Semester 6</option>
+                <option value="7">Semester 7</option>
+                <option value="8">Semester 8</option>
+            </select>
+
+            <label for="subject">Subject:</label>
+            <select id="subject" onchange="updateDocs()">
+                <option value="">--Select Subject--</option>
+            </select>
+        </form>
+        <h3>Available Documents</h3>
+        <ul id="documents"></ul>
+        <br>
+        <br>
+        <br>
+        <br>
+    </main>
+    <footer>
+        <p>&copy; 2024 Note Beacon. All Rights Reserved.</p>
+    </footer>
+    <script src="pre-papers.js"></script>
+</body>
+</html>

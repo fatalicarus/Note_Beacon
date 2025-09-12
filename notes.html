@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note Beacon</title>
+    <link rel="stylesheet" href="notes.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="IMG/logo.png" alt="Note Beacon Logo" class="header-logo">
+        </div>
+        <nav>
+            <h1>Note Beacon</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="notes.html">Notes</a></li>
+                <li><a href="minor.html">Minor Projects</a></li>
+                <li><a href="pre-papers.html">Previous Papers</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="header-container">
+        </div>
+    </header> 
+    <main>
+        <section id="student-info">
+            <h2>Welcome Students!</h2>
+            <b>
+            <p>Here you can find all the notes and study materials for your courses and semesters. </p>
+            <p>through the categories to find the documents you need, and download them directly for easy access.</p>
+            <p>If you have any questions or need assistance, </p>
+            <p>free to contact us through the <a href="contact.html">Contact Us</a> page.</p>
+            </b>
+        </section>
+        <h2>Select Course, Semester, and Subject For Notes</h2>
+        <form>
+            <label for="course">Course:</label>
+            <select id="course" onchange="updateSubjects()">
+                <option value="">--Select Course--</option>
+                <option value="bca">BCA</option>
+                <option value="btech_cse">BTech (CSE)</option>
+                <option value="btech_ece">BTech (ECE)</option>
+            </select>
+            <label for="semester">Semester:</label>
+            <select id="semester" onchange="updateSubjects()">
+                <option value="">--Select Semester--</option>
+                <option value="1">Semester 1</option>
+                <option value="2">Semester 2</option>
+                <option value="3">Semester 3</option>
+                <option value="4">Semester 4</option>
+                <option value="5">Semester 5</option>
+                <option value="6">Semester 6</option>
+                <option value="7">Semester 7</option>
+                <option value="8">Semester 8</option>
+            </select>
+            <label for="subject">Subject:</label>
+            <select id="subject" onchange="updateDocs()">
+                <option value="">--Select Subject--</option>
+            </select>
+        </form>
+        <h3>Available Documents</h3>
+        <ul id="documents"></ul>
+    </main>
+    <footer>
+        <p>&copy; 2024 Note Beacon. All Rights Reserved.</p>
+    </footer>
+    <script src="notes.js"></script>
+</body>
+</html>

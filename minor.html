@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note Beacon</title>
+    <link rel="stylesheet" href="minor.css">
+
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="IMG/logo.png" alt="Note Beacon Logo" class="header-logo">
+        </div>
+        <nav>
+            <h1>Note Beacon</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="notes.html">Notes</a></li>
+                <li><a href="minor.html">Minor Projects</a></li>
+                <li><a href="pre-papers.html">Previous Papers</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="header-container">
+        </div>
+    </header>
+    <main>
+        <section id="minor-courses">
+            <h2>Unlock Your Potential with Minor Courses</h2>
+            <b>
+            <p>Minor courses provide a unique opportunity to broaden your knowledge beyond your major, offering a well-rounded academic experience. Whether you're interested in expanding your skills in technology, business, or the arts, we offer a variety of minor courses to help you stand out.</p>
+            <p>Explore the available minors and access study materials tailored to your needs. All resources are designed to guide you through each semester smoothly.</p>
+            <p>Need assistance or further details about specific minors? <a href="contact.html">Contact us</a> for more information and guidance.</p>
+            </b>
+        </section>        
+        <h2>Select Subject and Semester For CBCS Notes</h2>
+        <h2></h2>
+        <form>
+            <label for="subject">Subject:</label>
+            <select id="subject" onchange="updateSemesters()">
+                <option value="">--Select Subject--</option>
+                <option value="Cloud_Computing">Cloud Computing</option>
+                <option value="Data_Analytics">Network Security</option>
+                <option value="Network_Security">Network Security</option>
+                <option value="Web_Technology">Web Technology</option>
+                <option value="IT_skills_for_Professionals">IT skills for Professionals</option>
+                <option value="Artificial_Intelligence">Artificial Intelligence</option>
+                <option value="Consumer_Electronics">Consumer Electronics</option>
+                <option value="Embedded_Systems">Embedded Systems</option>
+                <option value="Instrumentation_Engineering">Instrumentation Engineering</option>
+                <option value="Signal_Processing">Signal Processing</option>
+                <option value="Wireless_Communication">Wireless Communication</option>
+                <option value="Mechanical_Engineering">Mechanical Engineering</option>
+                <option value="Renewable_Energy">Renewable Energy</option>
+                <option value="Robotics">Robotics</option>
+                <option value="Construction_Engineering">Construction_Engineering</option>
+                <option value="Nanotechnology">Nanotechnology</option>
+            </select>
+            <label for="semester">Semester:</label>
+            <select id="semester" onchange="updateDocs()">
+                <option value="">--Select Semester--</option>
+            </select>
+        </form>
+        <h3>Available Documents</h3>
+        <ul id="documents"></ul>
+    </main>
+    <footer>
+        <p>&copy; 2024 Note Beacon. All Rights Reserved.</p>
+    </footer>
+    <script src="minor.js"></script>
+</body>
+</html>
