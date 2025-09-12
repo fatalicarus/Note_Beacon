@@ -68,7 +68,7 @@ function updateSubjects()
                 //----------BCA---semeseter 1 ----------------------------------
                 if (course === 'bca' && semester === '1' && subject === 'Subject 1') {
                     documents = [
-                        'uploads/doc1.pdf',
+                        'doc1.pdf',
                         'doc2.pdf',
                         'doc3.pdf',
                         'doc4.pdf',
@@ -3015,3 +3015,4 @@ function updateSubjects()
             }
 
         }
+
